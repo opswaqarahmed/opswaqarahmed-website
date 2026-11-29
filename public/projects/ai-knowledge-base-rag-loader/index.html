@@ -16,13 +16,13 @@
 <meta property="og:image" content="https://opswaqarahmed.pages.dev/assets/img/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Waqar Ahmed, AI Automation Expert. Make every lead move forward. 24/7 AI website receptionists, GoHighLevel pipelines, n8n workflows, and Supabase pgvector RAG for home remodelers, residential contractors and home-service businesses worldwide.">
+<meta property="og:image:alt" content="Waqar Ahmed, AI Automation Specialist. Make every lead move forward. 24/7 AI website receptionists, GoHighLevel pipelines, n8n workflows, and Supabase pgvector RAG for home remodelers, residential contractors and home-service businesses worldwide.">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="AI Knowledge Base &amp; RAG Loader: n8n + Supabase pgvector | Waqar Ahmed">
 <meta name="twitter:description" content="Demo build: a one-click n8n loader that saves eight policy sections into Supabase pgvector with Gemini Embeddings for a GoHighLevel-ready AI receptionist.">
 <meta name="twitter:image" content="https://opswaqarahmed.pages.dev/assets/img/og-image.png">
-<meta name="twitter:image:alt" content="Waqar Ahmed, AI Automation Expert. Make every lead move forward. 24/7 AI website receptionists, GoHighLevel pipelines, n8n workflows, and Supabase pgvector RAG for home remodelers, residential contractors and home-service businesses worldwide.">
+<meta name="twitter:image:alt" content="Waqar Ahmed, AI Automation Specialist. Make every lead move forward. 24/7 AI website receptionists, GoHighLevel pipelines, n8n workflows, and Supabase pgvector RAG for home remodelers, residential contractors and home-service businesses worldwide.">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" href="/assets/img/wa-mark.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
@@ -69,7 +69,7 @@ Menu
 <p>After-hours homeowner inquiries ("Do you handle permits?", "How long does a bathroom take?", "What happens at the site visit?") cause generic chatbots to guess prices or promises. For a remodeling contractor, a guessed price or permit promise becomes a promise the team has to take back. The assistant needs one approved library of verified company facts, and the owner needs a simple way to refresh it when those facts change.</p>
 <h2>What I built</h2>
 <p>A four-node linear loader in n8n. One click runs it from start to finish:</p>
-<figure class="arch"><ol class="chain"><li class="is-n8n"><span class="tool">n8n</span><strong>Run to load knowledge base</strong><span class="does">The manual trigger. One click starts the load.</span></li><li class="is-n8n"><span class="tool">n8n + Supabase</span><strong>Clear old knowledge</strong><span class="does">Removes the existing rows first, so a refresh never leaves duplicates.</span></li><li class="is-n8n"><span class="tool">n8n</span><strong>Elite Knowledge Text</strong><span class="does">Holds the company facts as eight structured policy sections.</span></li><li class="is-n8n"><span class="tool">n8n + Supabase</span><strong>Save to Supabase</strong><span class="does">Writes each chunk and its embedding to the Supabase vector store (pgvector).</span></li></ol><figcaption>The four-node linear loader: Run to load knowledge base, Clear old knowledge, Elite Knowledge Text, Save to Supabase.</figcaption></figure>
+<figure class="arch"><ol class="chain"><li class="is-n8n"><span class="tool">n8n</span><strong>Run to load knowledge base</strong><span class="does">The manual trigger. One click starts the load.</span></li><li class="is-n8n"><span class="tool">n8n + Supabase</span><strong>Clear old knowledge</strong><span class="does">Removes the existing rows first, so a refresh never leaves duplicates.</span></li><li class="is-n8n"><span class="tool">n8n</span><strong>Company Knowledge Text</strong><span class="does">Holds the sample company facts as eight structured policy sections.</span></li><li class="is-n8n"><span class="tool">n8n + Supabase</span><strong>Save to Supabase</strong><span class="does">Writes each chunk and its embedding to the Supabase vector store (pgvector).</span></li></ol><figcaption>The four-node linear loader: Run to load knowledge base, Clear old knowledge, Company Knowledge Text, Save to Supabase.</figcaption></figure>
 <h3>Three helper nodes</h3>
 <div class="table-wrap"><table class="ruled">
 <caption class="visually-hidden">Helper nodes attached to the Save to Supabase node</caption>
@@ -90,7 +90,7 @@ Menu
 <!-- Paste Loom or YouTube embed URL here -->
 <figure class="video-wrap"><div class="video" id="kb-walkthrough"><!-- Paste Loom or YouTube embed URL here -->
 <p class="video-empty">Walkthrough video, about 3.5 minutes. Being added here.</p></div><figcaption>AI Knowledge Base and RAG Loader: 3.5-minute walkthrough</figcaption></figure>
-<aside class="provenance" aria-labelledby="prov-title"><span class="chip chip--sandbox">Demo</span><h2 id="prov-title">Build provenance</h2><p>I built this loader in my own n8n and Supabase sandbox, so you can inspect the exact architecture without exposing any private client data.</p><dl><div><dt>Build type</dt><dd>Demo</dd></div><div><dt>Practice company</dt><dd>a sample company (Demo) in a dedicated GoHighLevel sandbox account</dd></div><div><dt>Data</dt><dd>Demo company facts written for a sample company</dd></div><div><dt>Deployment</dt><dd>Not paid client work</dd></div><div><dt>Results</dt><dd>Build specs only. No live-visitor results or retrieval-accuracy figures are reported.</dd></div></dl></aside>
+<aside class="provenance" aria-labelledby="prov-title"><span class="chip chip--sandbox">Demo</span><h2 id="prov-title">Build provenance</h2><p>I built this loader in my own n8n and Supabase sandbox, so you can inspect the exact architecture without exposing any private client data.</p><dl><div><dt>Build type</dt><dd>Demo</dd></div><div><dt>Practice company</dt><dd>Sample company (demo build in a dedicated GoHighLevel sandbox account)</dd></div><div><dt>Data</dt><dd>Demo company facts written for a sample company (demo build)</dd></div><div><dt>Deployment</dt><dd>Not paid client work</dd></div><div><dt>Results</dt><dd>Build specs only. No live-visitor results or retrieval-accuracy figures are reported.</dd></div></dl></aside>
 <h2>Before using this for a live business</h2>
 <ul>
 <li>Measure the current process first, so any improvement can be compared with a real baseline.</li>
@@ -110,7 +110,7 @@ Menu
 <span class="brand-name">Waqar Ahmed<small>AI automation</small></span>
 </a>
 <p class="footer-tagline">Make every lead move forward.</p>
-<p>AI Automation Expert. 24/7 AI website receptionists, GoHighLevel pipelines and n8n workflows for home remodelers, residential contractors and home-service businesses worldwide, and white-label builds for GoHighLevel agencies.</p>
+<p>AI Automation Specialist. 24/7 AI website receptionists, GoHighLevel pipelines and n8n workflows for home remodelers, residential contractors and home-service businesses worldwide, and white-label builds for GoHighLevel agencies.</p>
 <p class="meta"><span>Khairpur District, Sindh, Pakistan</span><span>Working remotely with clients worldwide</span><a href="mailto:meetwith.waqarahmed@gmail.com">meetwith.waqarahmed@gmail.com</a></p>
 </div>
 <nav aria-labelledby="footer-explore">
