@@ -9,7 +9,7 @@ Waqar Ahmed's client-facing services are strictly AI agents, GoHighLevel, n8n wo
 - Agency partners: CRM and marketing agencies seeking clean, modular GoHighLevel Sub-Account + n8n + Supabase pgvector backend builds and technical partnerships.
 
 ## About
-- Role: AI Automation Specialist (portfolio & contractors) · AI Automation Expert (Bizko & white-label GoHighLevel agencies).
+- Role: AI Automation Specialist · Bizko & @opswaqarahmed.
 - Background: About eight years in branch banking operations at MCB Bank Limited before specializing in AI automation. MBA (2015), BBA (Honors) (2013).
 - Specializing in AI automation since May 2022.
 - Training: LOOP Institute of Applied AI, GoHighLevel certification training: completed.
