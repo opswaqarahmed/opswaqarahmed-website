@@ -962,8 +962,8 @@ career = head('Career Portfolio | Waqar Ahmed — AI Automation & Agentic AI Spe
     <section class="section" aria-labelledby="career-experience">
       <div class="container">
         <div class="section-head"><h2 id="career-experience">Professional experience</h2><p>AI automation delivery supported by nearly eight years of banking operations experience.</p></div>
-        <div class="timeline" style="margin-top:24px">
-          <article class="timeline-item">
+        <ol class="rows rows--2" style="margin-top:24px">
+          <li>
             <h3>Independent AI Automation Specialist</h3>
             <p class="meta">opswaqarahmed · Jun 2024–Present</p>
             <ul class="ticks">
@@ -971,7 +971,7 @@ career = head('Career Portfolio | Waqar Ahmed — AI Automation & Agentic AI Spe
               <li>Develop GoHighLevel CRM pipelines, lead capture, qualification, follow-up and appointment workflows.</li>
               <li>Connect business tools through APIs and webhooks, with duplicate checks, exception paths and human handoff.</li>
             </ul>
-          </article>
+          </li>
           <article class="timeline-item">
             <h3>AI Automation Expert — project-based freelance engagement</h3>
             <p class="meta">Bizko · Remote · Dec 2024–Present</p>
@@ -996,13 +996,13 @@ career = head('Career Portfolio | Waqar Ahmed — AI Automation & Agentic AI Spe
             <p class="meta">MCB Bank Limited · Jul 2014–Feb 2019</p>
             <p>Handled general banking operations with a focus on accurate processing, customer service and compliance procedures.</p>
           </article>
-        </div>
+        </ol>
       </div>
     </section>
     <section class="section section--white" aria-labelledby="career-projects">
       <div class="container">
         <div class="section-head"><h2 id="career-projects">Selected project portfolio</h2><p>The following are labelled Reference / Demo Builds unless a project page explicitly states otherwise. Demo work uses sample-company or test data and is not presented as paid client work.</p></div>
-        <div class="case-list" style="margin-top:24px">
+        <ul class="case-list" style="margin-top:24px">
           <article class="case-row">
             <div><p class="kicker">Reference / Demo Build · n8n · Supabase · Gemini</p><h3>AI Knowledge Base &amp; RAG Loader</h3><p>A one-click n8n loader that processes eight structured policy sections, generates embeddings and stores chunks in Supabase pgvector. Includes chunking configuration and Row Level Security.</p><a href="/projects/ai-knowledge-base-rag-loader/">View architecture and build details</a></div>
           </article>
@@ -1015,7 +1015,7 @@ career = head('Career Portfolio | Waqar Ahmed — AI Automation & Agentic AI Spe
           <article class="case-row">
             <div><p class="kicker">Reference / Demo Build · n8n · GoHighLevel</p><h3>Lead Scoring &amp; Follow-up</h3><p>An eight-node workflow that checks new CRM contacts, scores four lead details and routes hot, warm and nurture leads to different next steps.</p><a href="/projects/quote-intake-followup/">View case study</a></div>
           </article>
-        </div>
+        </ul>
         <p style="margin-top:24px"><a class="btn btn--quiet" href="/projects/">Explore all demo builds</a></p>
       </div>
     </section>
