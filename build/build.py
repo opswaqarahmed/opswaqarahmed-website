@@ -114,7 +114,7 @@ CTA_NOTE = 'A 15-minute consultation about one workflow. No sales pitch. You kee
 NEWTAB = '<span class="visually-hidden"> (opens in a new tab)</span>'
 EXT = 'rel="noopener noreferrer" target="_blank"'
 
-NAV = [('Services', '/services/'), ('AI Receptionist', '/projects/website-estimate-assistant/'), ('Work', '/projects/'), ('About', '/about/'), ('Contact', '/contact/')]
+NAV = [('Services', '/services/'), ('AI Receptionist', '/projects/website-estimate-assistant/'), ('Work', '/projects/'), ('Career', '/career/'), ('About', '/about/'), ('Contact', '/contact/')]
 
 
 # ---------------------------------------------------------------- Shell
@@ -923,6 +923,123 @@ proj = head('AI Agent, GoHighLevel &amp; n8n Demo Builds for a Sample Remodeler 
 ''' + footer()
 write('projects/index.html', proj)
 
+# ---------------------------------------------------------------- Career portfolio
+career = head('Career Portfolio | Waqar Ahmed — AI Automation & Agentic AI Specialist',
+              'Professional experience, technical skills and selected demo builds in AI agents, GoHighLevel, n8n automation, RAG and API integrations.',
+              '/career/', jsonld=crumbs(('Home', '/'), ('Career', None))) + header('/career/') + f'''
+  <main id="main">
+{page_hero('AI Automation &amp; Agentic AI Specialist',
+           'I design practical AI agents and automation systems using GoHighLevel, n8n and RAG. My background in branch banking operations brings a focus on ownership, traceability, exception handling and reliable processes.',
+           [('Home', '/'), ('Career', None)], kicker='Career portfolio')}
+    <section class="section" aria-labelledby="career-intro">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="career-intro">Professional summary</h2>
+          <p>AI automation specialist with hands-on project and freelance experience building AI website receptionists, RAG knowledge bases, CRM pipelines and workflow integrations. Experienced in translating operational requirements into documented systems with clear handoffs and error handling.</p>
+        </div>
+        <div class="facts" style="margin-top:28px">
+          <div><dt>Target roles</dt><dd>AI Automation Specialist · n8n Automation Developer · GoHighLevel Automation Specialist · AI Agent / RAG Implementation Specialist · Workflow Integration Specialist</dd></div>
+          <div><dt>Location</dt><dd>{BASE}; remote, worldwide</dd></div>
+          <div><dt>Engagement</dt><dd>Full-time · Part-time · Freelance · Remote preferred</dd></div>
+          <div><dt>Languages</dt><dd>English · Urdu · Sindhi</dd></div>
+        </div>
+        <p style="margin-top:28px"><a class="btn" href="mailto:{EMAIL}?subject=Career%20opportunity">Contact me about an opportunity</a> <a class="btn btn--quiet" href="{LINKEDIN}" {EXT}>LinkedIn profile{NEWTAB}</a></p>
+      </div>
+    </section>
+    <section class="section section--white" aria-labelledby="career-skills">
+      <div class="container">
+        <div class="section-head"><h2 id="career-skills">Technical skills</h2><p>Tools and implementation areas used across my projects and professional work.</p></div>
+        <div class="facts" style="margin-top:24px">
+          <div><dt>CRM &amp; automation</dt><dd>GoHighLevel (GHL), CRM pipelines, contacts, custom fields, tags, workflows, calendars, forms, nurture and lead routing</dd></div>
+          <div><dt>Workflow engineering</dt><dd>n8n (self-hosted and cloud), workflow design, webhooks, scheduled automation, duplicate checks, retries, error alerts and logging</dd></div>
+          <div><dt>AI agents &amp; RAG</dt><dd>AI agents, RAG website receptionists, knowledge-base design, document chunking, semantic retrieval, Gemini Embeddings and Supabase pgvector</dd></div>
+          <div><dt>Integrations &amp; development</dt><dd>REST APIs, webhooks, JSON, OAuth concepts, JavaScript, Python, HTML, CSS, SQL and Git</dd></div>
+          <div><dt>Platforms &amp; tools</dt><dd>Supabase, ChatGPT, Claude, Gemini, GitHub, Cloudflare, WordPress, Make and Zapier</dd></div>
+          <div><dt>Operational controls</dt><dd>Process mapping, SOPs, QA, exception handling, data validation, access control, audit-friendly records and human handoff</dd></div>
+        </div>
+      </div>
+    </section>
+    <section class="section" aria-labelledby="career-experience">
+      <div class="container">
+        <div class="section-head"><h2 id="career-experience">Professional experience</h2><p>AI automation delivery supported by nearly eight years of banking operations experience.</p></div>
+        <div class="timeline" style="margin-top:24px">
+          <article class="timeline-item">
+            <h3>Independent AI Automation Specialist</h3>
+            <p class="meta">opswaqarahmed · Jun 2024–Present</p>
+            <ul class="ticks">
+              <li>Design and build 24/7 AI Website Receptionists and RAG knowledge bases using n8n, Supabase pgvector and AI model integrations.</li>
+              <li>Develop GoHighLevel CRM pipelines, lead capture, qualification, follow-up and appointment workflows.</li>
+              <li>Connect business tools through APIs and webhooks, with duplicate checks, exception paths and human handoff.</li>
+            </ul>
+          </article>
+          <article class="timeline-item">
+            <h3>AI Automation Expert — project-based freelance engagement</h3>
+            <p class="meta">Bizko · Remote · Dec 2024–Present</p>
+            <ul class="ticks">
+              <li>Deliver project-based GoHighLevel, n8n, API integration, RAG and AI-agent implementation work.</li>
+              <li>Build CRM pipelines, AI lead qualification, website chat and Voice AI experiences for business workflows.</li>
+              <li>Configure workflow logic and operational safeguards to make automation easier to monitor and maintain.</li>
+            </ul>
+          </article>
+          <article class="timeline-item">
+            <h3>Branch Service Manager</h3>
+            <p class="meta">MCB Bank Limited · Mar 2021–May 2022</p>
+            <p>Managed branch service operations, customer service processes, operational controls and service delivery.</p>
+          </article>
+          <article class="timeline-item">
+            <h3>Teller Services Supervisor</h3>
+            <p class="meta">MCB Bank Limited · Feb 2019–Mar 2021</p>
+            <p>Supervised teller operations, transaction controls, service standards and daily operational processes.</p>
+          </article>
+          <article class="timeline-item">
+            <h3>General Banking Officer</h3>
+            <p class="meta">MCB Bank Limited · Jul 2014–Feb 2019</p>
+            <p>Handled general banking operations with a focus on accurate processing, customer service and compliance procedures.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="section section--white" aria-labelledby="career-projects">
+      <div class="container">
+        <div class="section-head"><h2 id="career-projects">Selected project portfolio</h2><p>The following are labelled Reference / Demo Builds unless a project page explicitly states otherwise. Demo work uses sample-company or test data and is not presented as paid client work.</p></div>
+        <div class="case-list" style="margin-top:24px">
+          <article class="case-row">
+            <div><p class="kicker">Reference / Demo Build · n8n · Supabase · Gemini</p><h3>AI Knowledge Base &amp; RAG Loader</h3><p>A one-click n8n loader that processes eight structured policy sections, generates embeddings and stores chunks in Supabase pgvector. Includes chunking configuration and Row Level Security.</p><a href="/projects/ai-knowledge-base-rag-loader/">View architecture and build details</a></div>
+          </article>
+          <article class="case-row">
+            <div><p class="kicker">Reference / Demo Build · AI agents · GoHighLevel · n8n</p><h3>24/7 AI Website Receptionist</h3><p>A retrieval-augmented AI agent and website chat experience designed to answer from a sample business knowledge base and support lead capture and human follow-up.</p><a href="/projects/website-estimate-assistant/">View case study</a></div>
+          </article>
+          <article class="case-row">
+            <div><p class="kicker">Reference / Demo Build · GoHighLevel · n8n · Gmail</p><h3>Supplier Quote Request Automation</h3><p>Matches suppliers by trade and city, sends individual quote requests and records workflow outcomes and follow-up tasks in GoHighLevel. The case study distinguishes one sample-run test results from estimates.</p><a href="/projects/supplier-quote-requests/">View case study and sample-run notes</a></div>
+          </article>
+          <article class="case-row">
+            <div><p class="kicker">Reference / Demo Build · n8n · GoHighLevel</p><h3>Lead Scoring &amp; Follow-up</h3><p>An eight-node workflow that checks new CRM contacts, scores four lead details and routes hot, warm and nurture leads to different next steps.</p><a href="/projects/quote-intake-followup/">View case study</a></div>
+          </article>
+        </div>
+        <p style="margin-top:24px"><a class="btn btn--quiet" href="/projects/">Explore all demo builds</a></p>
+      </div>
+    </section>
+    <section class="section" aria-labelledby="career-education">
+      <div class="container">
+        <div class="section-head"><h2 id="career-education">Education &amp; professional development</h2></div>
+        <div class="facts" style="margin-top:24px">
+          <div><dt>MBA — Human Resource Management</dt><dd>2015</dd></div>
+          <div><dt>BBA (Honours) — General Management</dt><dd>2013</dd></div>
+          <div><dt>Diploma in Information Technology</dt><dd>2011</dd></div>
+          <div><dt>Professional development</dt><dd>GoHighLevel certification training — LOOP Institute of Applied AI (completed; as reported in my profile)</dd></div>
+        </div>
+      </div>
+    </section>
+    <section class="section section--white" aria-labelledby="career-contact">
+      <div class="container">
+        <div class="section-head"><h2 id="career-contact">Let's discuss a role or project</h2><p>I'm open to remote opportunities and relevant international roles in AI automation, agentic workflows, GoHighLevel and n8n implementation.</p></div>
+        <p style="margin-top:24px"><a class="btn" href="mailto:{EMAIL}?subject=Career%20opportunity">Email: {EMAIL}</a> <a class="btn btn--quiet" href="{LINKEDIN}" {EXT}>Connect on LinkedIn{NEWTAB}</a> <a class="btn btn--quiet" href="https://github.com/opswaqarahmed" {EXT}>GitHub{NEWTAB}</a></p>
+      </div>
+    </section>
+  </main>
+''' + footer()
+write('career/index.html', career)
+
 # ---------------------------------------------------------------- About
 if HEADSHOT:
     PORTRAIT = f'<div class="portrait"><img src="{HEADSHOT}" alt="Waqar Ahmed — AI Automation Expert" width="800" height="800"></div>'
@@ -1544,7 +1661,7 @@ Waqar Ahmed's client-facing services are strictly AI agents, GoHighLevel, n8n wo
 - Handle: @opswaqarahmed
 - Contact: {SITE}/contact/ (15-minute consultation request), email {EMAIL} or {LINKEDIN}
 
-## Productized Packages
+## Career Portfolio\n- [Career portfolio]({SITE}/career/): professional summary, technical skills, experience, education and selected Reference / Demo Builds.\n- Target roles: AI Automation Specialist, n8n Automation Developer, GoHighLevel Automation Specialist, AI Agent / RAG Implementation Specialist and Workflow Integration Specialist.\n\n## Productized Packages
 """ + ''.join(f"- [{lab}: {t}]({SITE}/services/) ({st}): {d}\n" for lab, t, st, d, _ in SERVICES) + f"""
 ## Agency Callout
 - Available for direct business builds and technical backend partnerships with CRM & marketing agencies (modular GoHighLevel Sub-Account + n8n + Supabase pgvector architecture).
@@ -1621,7 +1738,7 @@ nf = head('Page not found | Waqar Ahmed', 'This page could not be found. Return 
 write('404.html', nf)
 
 # ---------------------------------------------------------------- sitemap, manifest, css, js
-urls = ['/', '/services/', '/projects/'] + [f"/projects/{c['slug']}/" for c in CASES] + ['/about/', '/contact/', '/privacy/', '/terms/']
+urls = ['/', '/services/', '/projects/', '/career/'] + [f"/projects/{c['slug']}/" for c in CASES] + ['/about/', '/contact/', '/privacy/', '/terms/']
 sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(
     f'  <url>\n    <loc>{SITE}{u}</loc>\n    <lastmod>{UPDATED[0]}</lastmod>\n  </url>\n' for u in urls) + '</urlset>\n'
 write('sitemap.xml', sm, raw=True)
