@@ -972,7 +972,7 @@ career = head('Career Portfolio | Waqar Ahmed — AI Automation & Agentic AI Spe
               <li>Connect business tools through APIs and webhooks, with duplicate checks, exception paths and human handoff.</li>
             </ul>
           </li>
-          <article class="timeline-item">
+          <li>
             <h3>AI Automation Expert — project-based freelance engagement</h3>
             <p class="meta">Bizko · Remote · Dec 2024–Present</p>
             <ul class="ticks">
@@ -980,22 +980,22 @@ career = head('Career Portfolio | Waqar Ahmed — AI Automation & Agentic AI Spe
               <li>Build CRM pipelines, AI lead qualification, website chat and Voice AI experiences for business workflows.</li>
               <li>Configure workflow logic and operational safeguards to make automation easier to monitor and maintain.</li>
             </ul>
-          </article>
-          <article class="timeline-item">
+          </li>
+          <li>
             <h3>Branch Service Manager</h3>
             <p class="meta">MCB Bank Limited · Mar 2021–May 2022</p>
             <p>Managed branch service operations, customer service processes, operational controls and service delivery.</p>
-          </article>
-          <article class="timeline-item">
+          </li>
+          <li>
             <h3>Teller Services Supervisor</h3>
             <p class="meta">MCB Bank Limited · Feb 2019–Mar 2021</p>
             <p>Supervised teller operations, transaction controls, service standards and daily operational processes.</p>
-          </article>
-          <article class="timeline-item">
+          </li>
+          <li>
             <h3>General Banking Officer</h3>
             <p class="meta">MCB Bank Limited · Jul 2014–Feb 2019</p>
             <p>Handled general banking operations with a focus on accurate processing, customer service and compliance procedures.</p>
-          </article>
+          </li>
         </ol>
       </div>
     </section>
@@ -1003,18 +1003,18 @@ career = head('Career Portfolio | Waqar Ahmed — AI Automation & Agentic AI Spe
       <div class="container">
         <div class="section-head"><h2 id="career-projects">Selected project portfolio</h2><p>The following are labelled Reference / Demo Builds unless a project page explicitly states otherwise. Demo work uses sample-company or test data and is not presented as paid client work.</p></div>
         <ul class="case-list" style="margin-top:24px">
-          <article class="case-row">
+          <li>
             <div><p class="kicker">Reference / Demo Build · n8n · Supabase · Gemini</p><h3>AI Knowledge Base &amp; RAG Loader</h3><p>A one-click n8n loader that processes eight structured policy sections, generates embeddings and stores chunks in Supabase pgvector. Includes chunking configuration and Row Level Security.</p><a href="/projects/ai-knowledge-base-rag-loader/">View architecture and build details</a></div>
-          </article>
-          <article class="case-row">
+          </li>
+          <li>
             <div><p class="kicker">Reference / Demo Build · AI agents · GoHighLevel · n8n</p><h3>24/7 AI Website Receptionist</h3><p>A retrieval-augmented AI agent and website chat experience designed to answer from a sample business knowledge base and support lead capture and human follow-up.</p><a href="/projects/website-estimate-assistant/">View case study</a></div>
-          </article>
-          <article class="case-row">
+          </li>
+          <li>
             <div><p class="kicker">Reference / Demo Build · GoHighLevel · n8n · Gmail</p><h3>Supplier Quote Request Automation</h3><p>Matches suppliers by trade and city, sends individual quote requests and records workflow outcomes and follow-up tasks in GoHighLevel. The case study distinguishes one sample-run test results from estimates.</p><a href="/projects/supplier-quote-requests/">View case study and sample-run notes</a></div>
-          </article>
-          <article class="case-row">
+          </li>
+          <li>
             <div><p class="kicker">Reference / Demo Build · n8n · GoHighLevel</p><h3>Lead Scoring &amp; Follow-up</h3><p>An eight-node workflow that checks new CRM contacts, scores four lead details and routes hot, warm and nurture leads to different next steps.</p><a href="/projects/quote-intake-followup/">View case study</a></div>
-          </article>
+          </li>
         </ul>
         <p style="margin-top:24px"><a class="btn btn--quiet" href="/projects/">Explore all demo builds</a></p>
       </div>
