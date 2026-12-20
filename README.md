@@ -17,7 +17,7 @@ Source for my portfolio website. I build lead-to-job systems for home-service bu
 | Home (`/`) | Who I help, the agent log, where leads stall, three packages and the white-label agency track, the 24/7 AI Website Receptionist, labelled evidence, how I work |
 | Services (`/services/`) | Package 01 AI Knowledge Base Foundation, Package 02 24/7 AI Website Receptionist + GoHighLevel pipeline, Package 03 Lead Operations & Monthly Retainer, white-label partner track, FAQ |
 | AI Receptionist (`/projects/website-estimate-assistant/`) | Flagship case study: RAG agent + chat widget (demo build for a sample company) |
-| Work (`/projects/`) | Three tested builds with published results on GitHub, plus seven earlier demo builds for a sample company and the published LOOP project |
+| Work (`/projects/`) | Three tested builds with published results on GitHub, plus seven earlier demo builds for a sample company, including the published LOOP project |
 | Career (`/career/`) | Experience, skills, selected projects and certification, for recruiters |
 | About (`/about/`) | Branch banking operations background (~8 years at MCB Bank Limited), principles, working hours |
 | Contact (`/contact/`) | 15-minute consultation form (GoHighLevel + n8n intake webhook when set, Formspree until then), AI receptionist widget hook, LinkedIn, email |
