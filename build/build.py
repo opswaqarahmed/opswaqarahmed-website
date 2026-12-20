@@ -1,5 +1,8 @@
 """Build the whole static site into ../public.
 
+WARNING (20 Dec 2026): public/ has newer hand edits (career page, tested builds, page titles) that are
+not in this file. Running this script will overwrite them. Port them here first.
+
 Brand v3.5 ("Agent Ledger": AI Automation). Everything a visitor reads is defined in this file:
 header, footer, every page, structured data, sitemap.xml, llms.txt.
 The stylesheet source is build/site.src.css and the script source is build/main.src.js;
@@ -25,7 +28,7 @@ BRAND = f'Waqar Ahmed | {BRAND_DESCRIPTOR}'
 BRAND_HTML = BRAND.replace('&', '&amp;')
 TAGLINE = 'Make every lead move forward.'
 BASE = 'Khairpur District, Sindh, Pakistan'   # always written exactly like this (see brand guide, section 1)
-REACH = 'Working remotely with clients worldwide'
+REACH = 'Available remotely worldwide'
 LOCATION = f'Based in {BASE}. {REACH}.'
 TOP_PILL = '● AI AGENTS · GOHIGHLEVEL · N8N · REMOTE, WORLDWIDE'
 MARKET = 'home remodelers, residential contractors and home-service businesses worldwide, and white-label builds for GoHighLevel agencies'
@@ -65,8 +68,8 @@ SAME_AS = [
 # Fill these in when you have the real thing. While a value is empty, the site simply
 # leaves that element out, so nothing invented or half-finished is ever published.
 CERT_ISSUER = 'LOOP Institute of Applied AI'
-CERT_TITLE = 'GoHighLevel certification training'  # exact title printed on the certificate
-CERT_DATE = ''             # completion date on the certificate, e.g. "October 2026"
+CERT_TITLE = 'The AI Automation Engine – Professional GoHighLevel Certification'  # exact title printed on the certificate
+CERT_DATE = 'November 2026'             # completion date on the certificate, e.g. "October 2026"
 HEADSHOT = '/assets/waqar-portrait.jpg'   # real portrait in public/assets/waqar-portrait.jpg
 BOOKING_URL = ''           # calendar link (GHL calendar, Cal.com...). Empty = audit form only
 TESTIMONIALS = []          # real, approved quotes only: [('Quote text', 'Name', 'Role, Company')]
@@ -656,7 +659,7 @@ home = head(home_title, home_desc, '/', jsonld=home_ld) + header('/') + f'''
         <div class="container">
           <ul aria-label="At a glance">
             <li><strong>About 8 years in bank operations</strong>Branch operations at MCB Bank, before automation.</li>
-            <li><strong>In AI automation since May 2022</strong>{cert_line().replace(CERT_ISSUER + ", ", "LOOP ")}.</li>
+            <li><strong>In AI automation since June 2024</strong>{cert_line().replace(CERT_ISSUER + ", ", "LOOP ")}.</li>
             <li><strong>You own everything</strong>Built in your accounts through a team invite, never a password.</li>
             <li><strong>Remote, Worldwide</strong>Working with home remodelers, residential contractors and home-service businesses worldwide, from {BASE}.</li>
           </ul>
@@ -1058,8 +1061,8 @@ about = head('About Waqar Ahmed | AI Automation Expert',
         <div>
           <h2 id="about-title">Hi, I'm Waqar Ahmed.</h2>
           <p style="margin-top:20px">I'm an <strong>{ROLE}</strong> at <strong>Bizko</strong> and independently under <code>@opswaqarahmed</code>. I work with home remodelers ({TRADES_LINE}), residential contractors and home-service businesses worldwide, and with the GoHighLevel agencies that serve them. I build four core systems: Supabase pgvector RAG knowledge bases, 24/7 AI website receptionists that answer from a business's own verified facts, GoHighLevel pipelines, and n8n workflows and AI agents.</p>
-          <p>Before automation, I spent about eight years in branch banking operations at MCB Bank, after earning my BBA (Honors) in 2013 and MBA in 2015. In a branch, every transaction is checked, owned and reconciled before the day closes. I build AI agents, GoHighLevel pipelines and n8n workflows to that same operational standard: duplicate checks, graceful error branches, a person signing off prices and promises, and an immutable record of what each agent did.</p>
-          <p>I have worked in AI automation since May 2022. I aim to make AI understandable, robust, and dependable: clear statuses, safe retries, actionable alerts, and honest reporting about what an agent or automation did.</p>
+          <p>Before automation, I spent about eight years in branch banking operations at MCB Bank, after earning my BBA (Honors) in 2013 and MBA in 2015. In a branch, every transaction is checked, owned and reconciled before the day closes. I build AI agents, GoHighLevel pipelines and n8n workflows to that same operational standard: duplicate checks, graceful error branches, a person signing off prices and promises, and a written record of what each agent did.</p>
+          <p>I have worked in AI automation since June 2024. I aim to make AI understandable, robust, and dependable: clear statuses, safe retries, actionable alerts, and honest reporting about what an agent or automation did.</p>
           <dl class="facts" style="margin-top:32px">
             <div><dt>Role</dt><dd>{ROLE} · Bizko &amp; @opswaqarahmed</dd></div>
             <div><dt>Focus</dt><dd>Remodeling &amp; service businesses worldwide, plus CRM &amp; marketing agencies</dd></div>
@@ -1654,7 +1657,7 @@ Waqar Ahmed's client-facing services are strictly AI agents, GoHighLevel, n8n wo
 ## About
 - Role: AI Automation Expert · Bizko & @opswaqarahmed.
 - Background: About eight years in branch banking operations at MCB Bank Limited before specializing in AI automation. MBA (2015), BBA (Honors) (2013).
-- Specializing in AI automation since May 2022.
+- Specializing in AI automation since June 2024.
 - Training: {cert_line()}.
 - Stack: GoHighLevel, n8n, AI Agents, Supabase (pgvector), Google Gemini Embeddings.
 - Location: {BASE}. {REACH}; all delivery is remote.

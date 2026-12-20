@@ -6,7 +6,7 @@ Source for my website (`@opswaqarahmed`). I'm an AI Automation Specialist—and 
 
 - Live site: https://opswaqarahmed.pages.dev
 - LinkedIn: https://www.linkedin.com/in/opswaqarahmed/
-- Based in Khairpur District, Sindh, Pakistan. Working remotely with clients worldwide.
+- Based in Khairpur District, Sindh, Pakistan. Available remotely worldwide.
 
 ## What the site shows
 
