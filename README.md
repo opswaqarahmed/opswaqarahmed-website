@@ -1,10 +1,12 @@
-# Waqar Ahmed | AI Automation
+# Waqar Ahmed | GoHighLevel & n8n Automation Specialist
 
 **Make every lead move forward.**
 
-Source for my website (`@opswaqarahmed`). I'm an AI Automation Specialist—and an AI Automation Expert at Bizko and for white-label GoHighLevel agency partnerships. I build 24/7 AI Website Receptionists, GoHighLevel (GHL) pipelines, n8n workflows, and Supabase (pgvector) RAG knowledge bases for residential remodeling contractors and home-service businesses worldwide, plus white-label n8n + Supabase RAG backends for GoHighLevel agencies.
+Source for my portfolio website. I build lead-to-job systems for home-service businesses in GoHighLevel and n8n, and I test how they fail.
 
 - Live site: https://opswaqarahmed.pages.dev
+- Career page: https://opswaqarahmed.pages.dev/career/
+- Demo projects: https://github.com/opswaqarahmed/home-service-automation-demos
 - LinkedIn: https://www.linkedin.com/in/opswaqarahmed/
 - Based in Khairpur District, Sindh, Pakistan. Available remotely worldwide.
 
@@ -15,7 +17,8 @@ Source for my website (`@opswaqarahmed`). I'm an AI Automation Specialist—and 
 | Home (`/`) | Who I help, the agent log, where leads stall, three packages and the white-label agency track, the 24/7 AI Website Receptionist, labelled evidence, how I work |
 | Services (`/services/`) | Package 01 AI Knowledge Base Foundation, Package 02 24/7 AI Website Receptionist + GoHighLevel pipeline, Package 03 Lead Operations & Monthly Retainer, white-label partner track, FAQ |
 | AI Receptionist (`/projects/website-estimate-assistant/`) | Flagship case study: RAG agent + chat widget (demo build for a sample company) |
-| Work (`/projects/`) | Seven demo builds for a sample company using test data, including the AI Knowledge Base & RAG Loader and the published LOOP supplier quote automation project |
+| Work (`/projects/`) | Three tested builds with published results on GitHub, plus seven earlier demo builds for a sample company and the published LOOP project |
+| Career (`/career/`) | Experience, skills, selected projects and certification, for recruiters |
 | About (`/about/`) | Branch banking operations background (~8 years at MCB Bank Limited), principles, working hours |
 | Contact (`/contact/`) | 15-minute consultation form (GoHighLevel + n8n intake webhook when set, Formspree until then), AI receptionist widget hook, LinkedIn, email |
 
