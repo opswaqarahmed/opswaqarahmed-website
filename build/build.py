@@ -1,6 +1,6 @@
 """Build the whole static site into ../public.
 
-WARNING (20 Dec 2026): public/ has newer hand edits (career page, tested builds, page titles) that are
+WARNING (20 Dec 2026): public/ has newer hand edits (career page, tested builds, page titles, menu) that are
 not in this file. Running this script will overwrite them. Port them here first.
 
 Brand v3.5 ("Agent Ledger": AI Automation). Everything a visitor reads is defined in this file:
@@ -21,8 +21,10 @@ OUT = pathlib.Path(os.environ.get('SITE_OUT') or HERE.parent / 'public')
 # AI agents, GoHighLevel, n8n and Supabase RAG knowledge bases are the delivery stack, named in all public copy.
 # Scope rule: no website-development or browser-extension services anywhere on the site.
 BRAND_DESCRIPTOR = 'AI Automation'
-ROLE = 'AI Automation Expert'        # job title used in hero kicker, About, structured data
-ROLE_TXT = 'AI Automation Expert'
+ROLE = 'AI Automation Specialist'   # public portfolio headlines, hero copy, contractor-facing positioning
+ROLE_TXT = 'AI Automation Specialist'
+AGENCY_ROLE = 'AI Automation Expert' # Bizko role and white-label GoHighLevel agency positioning
+AGENCY_ROLE_TXT = 'AI Automation Expert'
 LOCKUP_LINE = 'AI automation'          # small line under the name in the header and footer
 BRAND = f'Waqar Ahmed | {BRAND_DESCRIPTOR}'
 BRAND_HTML = BRAND.replace('&', '&amp;')
@@ -202,7 +204,7 @@ def footer(widget=False):
 '''
 
 
-OG_ALT = 'Waqar Ahmed, AI Automation Expert. Make every lead move forward. 24/7 AI website receptionists, GoHighLevel pipelines, n8n workflows, and Supabase pgvector RAG for home remodelers, residential contractors and home-service businesses worldwide.'
+OG_ALT = f'Waqar Ahmed, {ROLE}. Make every lead move forward. 24/7 AI website receptionists, GoHighLevel pipelines, n8n workflows, and Supabase pgvector RAG for home remodelers, residential contractors and home-service businesses worldwide.'
 
 
 def head(title, desc, path, og_type='website', jsonld=None, noindex=False):
@@ -395,7 +397,7 @@ PERSON = {
     "@type": "Person", "@id": SITE + "/#person", "name": "Waqar Ahmed", "alternateName": BRAND, "url": SITE + "/",
     "image": SITE + (HEADSHOT or "/assets/img/apple-touch-icon.png"),
     "jobTitle": ROLE_TXT,
-    "description": "AI Automation Expert: 24/7 AI website receptionists (RAG), GoHighLevel pipelines, n8n workflows, and Supabase pgvector knowledge bases for home remodelers, residential contractors and home-service businesses worldwide, with modular backend architecture for GoHighLevel client sub-accounts. MBA, BBA (Honors), ~8 years in branch banking operations at MCB Bank. Based in Khairpur District, Sindh, Pakistan; working remotely worldwide.",
+    "description": f"{ROLE_TXT}: 24/7 AI website receptionists (RAG), GoHighLevel pipelines, n8n workflows, and Supabase pgvector knowledge bases for home remodelers, residential contractors and home-service businesses worldwide, with modular backend architecture for GoHighLevel client sub-accounts. MBA, BBA (Honors), ~8 years in branch banking operations at MCB Bank. Based in Khairpur District, Sindh, Pakistan; working remotely worldwide.",
     "address": {"@type": "PostalAddress", "addressLocality": "Khairpur District", "addressRegion": "Sindh", "addressCountry": "PK"},
     "knowsAbout": ["AI automation", "AI agents", "AI website receptionist", "Retrieval-augmented generation (RAG)", "GoHighLevel", "n8n", "Supabase pgvector", "Google Gemini embeddings", "Workflow automation", "CRM automation", "Lead qualification", "Supplier quote automation"],
     "hasCredential": {"@type": "EducationalOccupationalCredential", "name": "LOOP GoHighLevel certification training (completed)",
@@ -632,8 +634,8 @@ STACK = [('AI Agents & RAG', 'Knowledge bases, semantic retrieval, and agent ste
 STACK_HTML = ('<ul class="stack-strip" aria-label="What I build with">' +
               ''.join(f'<li><strong>{a}</strong><span>{b}</span></li>' for a, b in STACK) + '</ul>')
 
-home_title = 'Waqar Ahmed | AI Automation Expert'
-home_desc = ('AI Automation Expert. 24/7 AI website receptionists, GoHighLevel pipelines, and n8n workflows for home remodelers, residential contractors and home-service businesses worldwide.')
+home_title = f'Waqar Ahmed | {ROLE}'
+home_desc = (f'{ROLE}. 24/7 AI website receptionists, GoHighLevel pipelines, and n8n workflows for home remodelers, residential contractors and home-service businesses worldwide.')
 home_ld = graph(
     {"@type": "WebSite", "@id": SITE + "/#website", "url": SITE + "/", "name": BRAND,
      "alternateName": "Waqar Ahmed", "inLanguage": "en", "publisher": {"@id": SITE + "/#person"}},
@@ -700,7 +702,7 @@ home = head(home_title, home_desc, '/', jsonld=home_ld) + header('/') + f'''
         <aside class="agency-callout" aria-labelledby="home-agency-title">
           <p class="kicker">For GoHighLevel agencies</p>
           <h3 id="home-agency-title">White-label builds behind your brand.</h3>
-          <p>I build AI receptionists, n8n workflows and Supabase knowledge bases inside your clients' sub-accounts. You keep the client relationship. I work from a written scope and hand over documentation your team can support.</p>
+          <p>As an {AGENCY_ROLE} for GoHighLevel marketing agencies, I build white-label AI receptionists, n8n workflows and Supabase RAG knowledge bases inside your clients' sub-accounts. You keep the client relationship. I work from a written scope and hand over documentation your team can support.</p>
           <div class="btn-row"><a class="btn" href="{AUDIT}">Talk about white-label work</a></div>
         </aside>
       </div>
@@ -858,7 +860,7 @@ svc = head('AI Agents, GoHighLevel &amp; n8n Packages | Waqar Ahmed',
       <div class="container">
         <aside class="agency-callout" aria-labelledby="svc-agency-title">
           <h3 id="svc-agency-title">Running a GoHighLevel agency?</h3>
-          <p>I build white-label AI receptionists, n8n workflows and Supabase RAG knowledge bases inside your clients' sub-accounts, behind your brand.</p>
+          <p>As an {AGENCY_ROLE} for GoHighLevel agencies, I build white-label AI receptionists, n8n workflows and Supabase RAG knowledge bases inside your clients' sub-accounts, behind your brand.</p>
           <p class="small"><em>Available for direct business builds and technical backend partnerships with CRM &amp; marketing agencies.</em></p>
         </aside>
       </div>
@@ -873,7 +875,7 @@ proj = head('AI Agent, GoHighLevel &amp; n8n Demo Builds for a Sample Remodeler 
             'Demo builds for a sample renovation business: AI knowledge base and RAG loader, 24/7 AI website receptionist, supplier quote automation and GoHighLevel pipelines.',
             '/projects/', jsonld=graph(
                 crumbs(('Home', '/'), ('Work', None)),
-                {"@type": "ItemList", "name": "a sample company (Demo) demo builds", "itemListElement": [
+                {"@type": "ItemList", "name": "Sample company demo builds", "itemListElement": [
                     {"@type": "ListItem", "position": i, "url": SITE + f"/projects/{c['slug']}/", "name": c.get('plain', c['title'])}
                     for i, c in enumerate(CASES, 1)]})) + header('/projects/') + f'''
   <main id="main">
@@ -1045,10 +1047,10 @@ write('career/index.html', career)
 
 # ---------------------------------------------------------------- About
 if HEADSHOT:
-    PORTRAIT = f'<div class="portrait"><img src="{HEADSHOT}" alt="Waqar Ahmed — AI Automation Expert" width="800" height="800"></div>'
+    PORTRAIT = f'<div class="portrait"><img src="{HEADSHOT}" alt="Waqar Ahmed — {ROLE}" width="800" height="800"></div>'
 else:
     PORTRAIT = '<div class="portrait portrait--mark"><img src="/assets/img/wa-mark.svg" alt="WA monogram, the Waqar Ahmed logo" width="128" height="128" loading="lazy"></div>'
-about = head('About Waqar Ahmed | AI Automation Expert',
+about = head(f'About Waqar Ahmed | {ROLE}',
              'Waqar Ahmed builds AI agents, GoHighLevel pipelines and n8n workflows for home remodelers, residential contractors and home-service businesses worldwide. MBA, BBA (Honors), ~8 years in bank operations.',
              '/about/', jsonld=graph(PERSON, PRO_SERVICE, crumbs(('Home', '/'), ('About', None)))) + header('/about/') + f'''
   <main id="main">
@@ -1060,7 +1062,7 @@ about = head('About Waqar Ahmed | AI Automation Expert',
         </div>
         <div>
           <h2 id="about-title">Hi, I'm Waqar Ahmed.</h2>
-          <p style="margin-top:20px">I'm an <strong>{ROLE}</strong> at <strong>Bizko</strong> and independently under <code>@opswaqarahmed</code>. I work with home remodelers ({TRADES_LINE}), residential contractors and home-service businesses worldwide, and with the GoHighLevel agencies that serve them. I build four core systems: Supabase pgvector RAG knowledge bases, 24/7 AI website receptionists that answer from a business's own verified facts, GoHighLevel pipelines, and n8n workflows and AI agents.</p>
+          <p style="margin-top:20px">I'm an <strong>{ROLE}</strong> at <code>@opswaqarahmed</code> and an <strong>{AGENCY_ROLE}</strong> at <strong>Bizko</strong>. I work with home remodelers ({TRADES_LINE}), residential contractors and home-service businesses worldwide, and with the GoHighLevel agencies that serve them. I build four core systems: Supabase pgvector RAG knowledge bases, 24/7 AI website receptionists that answer from a business's own verified facts, GoHighLevel pipelines, and n8n workflows and AI agents.</p>
           <p>Before automation, I spent about eight years in branch banking operations at MCB Bank, after earning my BBA (Honors) in 2013 and MBA in 2015. In a branch, every transaction is checked, owned and reconciled before the day closes. I build AI agents, GoHighLevel pipelines and n8n workflows to that same operational standard: duplicate checks, graceful error branches, a person signing off prices and promises, and a written record of what each agent did.</p>
           <p>I have worked in AI automation since June 2024. I aim to make AI understandable, robust, and dependable: clear statuses, safe retries, actionable alerts, and honest reporting about what an agent or automation did.</p>
           <dl class="facts" style="margin-top:32px">
@@ -1132,7 +1134,7 @@ def provenance(data='Test data shaped like real renovation jobs',
                intro='I built and tested this workflow inside a dedicated GoHighLevel and n8n sandbox, so you can inspect the exact architecture without exposing any private client CRM data.'):
     rows = [
         ('Build type', 'Demo'),
-        ('Practice company', 'a sample company (Demo) in a dedicated GoHighLevel sandbox account'),
+        ('Practice company', 'Sample company (demo build in a dedicated GoHighLevel sandbox account)'),
         ('Data', data),
         ('Deployment', 'Not paid client work'),
         ('Results', results),
@@ -1226,7 +1228,7 @@ r_demo = f'<a class="btn btn--quiet ext" href="{R["demo_url"]}" {EXT}>Watch the 
 case_page('website-estimate-assistant',
           f'{FLAGSHIP}: RAG Agent and Chat Widget | Waqar Ahmed',
           f'Demo build: a RAG agent and chat widget for a renovation business that answers from verified company facts, 24/7, with GoHighLevel and n8n behind it.',
-          'A retrieval-augmented (RAG) AI agent with a chat widget on the a sample company (Demo) website. It answers visitor questions from the business\'s own content, day or night.',
+          'A retrieval-augmented (RAG) AI agent with a chat widget on a sample company website (demo build). It answers visitor questions from the business\'s own content, day or night.',
           r_tested + f'''
 <p class="note note--teal" role="note"><strong>Service name:</strong> I offer this build to clients as the <strong>{FLAGSHIP}</strong>. The case study below is the demo version, built for a sample company.</p>
 <h2>The problem</h2>
@@ -1271,9 +1273,9 @@ case_page('ai-knowledge-base-rag-loader',
 {chain([
     ('n8n', 'Run to load knowledge base', 'The manual trigger. One click starts the load.'),
     ('n8n + Supabase', 'Clear old knowledge', 'Removes the existing rows first, so a refresh never leaves duplicates.'),
-    ('n8n', 'Elite Knowledge Text', 'Holds the company facts as eight structured policy sections.'),
+    ('n8n', 'Company Knowledge Text', 'Holds the sample company facts as eight structured policy sections.'),
     ('n8n + Supabase', 'Save to Supabase', 'Writes each chunk and its embedding to the Supabase vector store (pgvector).'),
-], 'The four-node linear loader: Run to load knowledge base, Clear old knowledge, Elite Knowledge Text, Save to Supabase.')}
+], 'The four-node linear loader: Run to load knowledge base, Clear old knowledge, Company Knowledge Text, Save to Supabase.')}
 <h3>Three helper nodes</h3>
 <div class="table-wrap"><table class="ruled">
 <caption class="visually-hidden">Helper nodes attached to the Save to Supabase node</caption>
@@ -1292,7 +1294,7 @@ case_page('ai-knowledge-base-rag-loader',
 </ul>
 <h2>Walkthrough</h2>
 {video(KB_VIDEO_EMBED, 'AI Knowledge Base and RAG Loader: 3.5-minute walkthrough')}''',
-          prov=provenance('Demo company facts written for a sample company',
+          prov=provenance('Demo company facts written for a sample company (demo build)',
                           'Build specs only. No live-visitor results or retrieval-accuracy figures are reported.',
                           intro='I built this loader in my own n8n and Supabase sandbox, so you can inspect the exact architecture without exposing any private client data.'),
           chips=[('sandbox', 'Demo'), ('stack', KB_PILL)])
@@ -1334,12 +1336,12 @@ case_page('supplier-quote-requests',
 case_page('quote-intake-followup',
           'Lead scoring and follow-up with n8n and GoHighLevel | Waqar Ahmed',
           'Demo build: an 8-node n8n workflow that scores GoHighLevel contacts every 10 minutes and routes hot, warm and nurture leads for a renovation business.',
-          'An 8-node n8n workflow, Elite Lead Scoring, that checks GoHighLevel every 10 minutes, scores new contacts on four details and sends each lead to the right next step.',
+          'An 8-node n8n workflow, Lead Scoring (demo build), that checks GoHighLevel every 10 minutes, scores new contacts on four details and sends each lead to the right next step.',
           spec(('8', 'nodes in the n8n scoring workflow'), ('10 min', 'between scoring runs'), ('3', 'routing paths: hot, warm, nurture'), ('1 hr', 'due time for the hot-lead call task')) + f'''
 <h2>The problem</h2>
 <p>Renovation companies get estimate requests of very different value. Without scoring, a large kitchen remodel booked for next month waits in the same queue as a small repair someday, and the best leads go cold.</p>
 <h2>What I built</h2>
-<p>The <strong>Elite Lead Scoring</strong> workflow in n8n runs in eight nodes:</p>
+<p>The <strong>Lead Scoring</strong> workflow in n8n runs in eight nodes:</p>
 {chain([
     ('n8n', 'Schedule trigger', 'Runs every 10 minutes.'),
     ('n8n + GoHighLevel API', 'Get contacts', 'Fetches contacts from GoHighLevel through the API.'),
@@ -1584,7 +1586,7 @@ FORM_PRIVACY = ('The consultation form does not store anything on this website: 
 legal_page('/privacy/', 'Privacy Policy | Waqar Ahmed', 'How Waqar Ahmed handles personal data from this website and enquiries, including GDPR, CCPA and SMS (A2P 10DLC) opt-in and opt-out.',
            'Privacy Policy', 'What personal data this website and my enquiry process use, why, and how you control it.', f'''
 <h2>Who I am</h2>
-<p>This website is run by Waqar Ahmed, an independent AI automation consultant (AI agents, GoHighLevel and n8n) based in {BASE}, working remotely with clients worldwide ("I", "me"). For privacy questions, email <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
+<p>This website is run by Waqar Ahmed, an independent AI automation consultant (AI agents, GoHighLevel and n8n) based in {BASE}, available remotely worldwide ("I", "me"). For privacy questions, email <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
 <h2>What I collect</h2>
 <ul>
 <li><strong>Enquiry details you choose to send</strong>, such as your name, work email, phone or WhatsApp number, trade type and the bottleneck you describe. {FORM_PRIVACY}</li>
@@ -1655,7 +1657,7 @@ Waqar Ahmed's client-facing services are strictly AI agents, GoHighLevel, n8n wo
 - Agency partners: CRM and marketing agencies seeking clean, modular GoHighLevel Sub-Account + n8n + Supabase pgvector backend builds and technical partnerships.
 
 ## About
-- Role: AI Automation Expert · Bizko & @opswaqarahmed.
+- Role: {ROLE_TXT} · Bizko & @opswaqarahmed.
 - Background: About eight years in branch banking operations at MCB Bank Limited before specializing in AI automation. MBA (2015), BBA (Honors) (2013).
 - Specializing in AI automation since June 2024.
 - Training: {cert_line()}.
@@ -1672,7 +1674,7 @@ Waqar Ahmed's client-facing services are strictly AI agents, GoHighLevel, n8n wo
 ## Demo Builds (Sample Company)
 These are demo builds for a sample company (Demo), using test or demo data. They are not paid client work.
 - [Website Estimate Assistant / {FLAGSHIP}]({SITE}/projects/website-estimate-assistant/): {CASES[0]['card']}
-- [AI Knowledge Base and RAG Loader]({SITE}/projects/ai-knowledge-base-rag-loader/): 4-node linear n8n loader (Run to load knowledge base -> Clear old knowledge -> Elite Knowledge Text -> Save to Supabase) with 3 helper nodes (Gemini Embeddings at vector(3072), Default Data Loader, Recursive Character Text Splitter at chunk size 900 / overlap 120), 8 structured policy sections, Row Level Security, and a 1-click deduplicated refresh.
+- [AI Knowledge Base and RAG Loader]({SITE}/projects/ai-knowledge-base-rag-loader/): 4-node linear n8n loader (Run to load knowledge base -> Clear old knowledge -> Company Knowledge Text -> Save to Supabase) with 3 helper nodes (Gemini Embeddings at vector(3072), Default Data Loader, Recursive Character Text Splitter at chunk size 900 / overlap 120), 8 structured policy sections, Row Level Security, and a 1-click deduplicated refresh.
 - [Supplier quote automation]({SITE}/projects/supplier-quote-requests/): n8n + GoHighLevel supplier matching; one sample run found 4 matching suppliers with 0 send failures; about 17 hours a month saved is an estimate (8 site visits a week), not a measured result.
 """ + ''.join(f"- [{c['title']}]({SITE}/projects/{c['slug']}/): {c['card']}\n" for c in CASES[3:]) + f"""
 ## Key Pages

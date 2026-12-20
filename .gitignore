@@ -18,3 +18,6 @@ node_modules/
 # Local working files (keep out of the website)
 Claude outputs/
 *.zip
+
+# Brand guide and banners: kept on my computer only
+brand/

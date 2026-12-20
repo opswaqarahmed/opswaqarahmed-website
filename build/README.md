@@ -47,7 +47,7 @@ While a value is empty the site leaves that element out, so nothing unfinished i
 
 ## Brand
 
-Brand guide v3.0 ("Agent Ledger"), logo files and social banners are in the `brand` folder.
+The brand guide, logo files and social banners are kept in the `brand` folder on my computer, not in this repository.
 Fonts are Manrope (headings) and DM Sans (text), self-hosted in `public/assets/fonts`.
 
 ## Scope rule
