@@ -229,7 +229,7 @@ def head(title, desc, path, og_type='website', jsonld=None, noindex=False):
   <meta property="og:title" content="{title}">
   <meta property="og:description" content="{desc}">
   <meta property="og:url" content="{url}">
-  <meta property="og:image" content="{SITE}/assets/img/og-image.png">
+  <meta property="og:image" content="{SITE}/assets/img/og-image-v2.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="{OG_ALT}">
@@ -237,15 +237,15 @@ def head(title, desc, path, og_type='website', jsonld=None, noindex=False):
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{title}">
   <meta name="twitter:description" content="{desc}">
-  <meta name="twitter:image" content="{SITE}/assets/img/og-image.png">
+  <meta name="twitter:image" content="{SITE}/assets/img/og-image-v2.png">
   <meta name="twitter:image:alt" content="{OG_ALT}">
 
   <link rel="icon" href="/favicon.ico" sizes="32x32">
   <link rel="icon" href="/assets/img/wa-mark.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
-  <link rel="preload" href="/assets/fonts/manrope-variable.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="preload" href="/assets/fonts/dm-sans-latin.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="/assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/site.css?v={ASSET_V}">{ld}
 </head>
 <body>
@@ -408,7 +408,7 @@ PERSON = {
 AREAS = [{"@type": "AdministrativeArea", "name": "Worldwide"}, {"@type": "Country", "name": "United States"}, {"@type": "Country", "name": "United Kingdom"}]
 PRO_SERVICE = {
     "@type": "ProfessionalService", "@id": SITE + "/#service", "name": BRAND, "url": SITE + "/",
-    "image": SITE + "/assets/img/og-image.png",
+    "image": SITE + "/assets/img/og-image-v2.png",
     "description": "Remote AI automation for home remodelers, residential contractors and home-service businesses worldwide and GoHighLevel agencies: Supabase RAG knowledge bases, 24/7 AI website receptionists, GoHighLevel pipelines, and n8n lead operations.",
     "audience": {"@type": "BusinessAudience", "name": "Home remodelers, residential contractors and home-service businesses worldwide; GoHighLevel agencies"},
     "slogan": TAGLINE, "founder": {"@id": SITE + "/#person"}, "employee": {"@id": SITE + "/#person"},
