@@ -66,7 +66,7 @@ Menu
 <div class="container prose">
 <ul class="figures"><li><span class="chip chip--plain">Build spec</span><span class="fig">4</span><span class="what">nodes in the linear loader</span></li><li><span class="chip chip--plain">Build spec</span><span class="fig">3</span><span class="what">helper nodes</span></li><li><span class="chip chip--plain">Build spec</span><span class="fig">8</span><span class="what">structured policy sections</span></li><li><span class="chip chip--plain">Build spec</span><span class="fig">3072</span><span class="what">embedding dimensions, <code>vector(3072)</code></span></li><li><span class="chip chip--plain">Build spec</span><span class="fig">900 / 120</span><span class="what">chunk size and overlap</span></li></ul>
 <h2>The problem</h2>
-<p>After-hours homeowner inquiries ("Do you handle permits?", "How long does a bathroom take?", "What happens at the site visit?") cause generic chatbots to guess prices or promises. For a remodeling contractor, a guessed price or permit promise becomes a promise the team has to take back. The assistant needs one approved library of verified company facts, and the owner needs a simple way to refresh it when those facts change.</p>
+<p>After-hours homeowner enquiries ("Do you handle permits?", "How long does a bathroom take?", "What happens at the site visit?") cause generic chatbots to guess prices or promises. For a remodeling contractor, a guessed price or permit promise becomes a promise the team has to take back. The assistant needs one approved library of verified company facts, and the owner needs a simple way to refresh it when those facts change.</p>
 <h2>What I built</h2>
 <p>A four-node linear loader in n8n. One click runs it from start to finish:</p>
 <figure class="arch"><ol class="chain"><li class="is-n8n"><span class="tool">n8n</span><strong>Run to load knowledge base</strong><span class="does">The manual trigger. One click starts the load.</span></li><li class="is-n8n"><span class="tool">n8n + Supabase</span><strong>Clear old knowledge</strong><span class="does">Removes the existing rows first, so a refresh never leaves duplicates.</span></li><li class="is-n8n"><span class="tool">n8n</span><strong>Company Knowledge Text</strong><span class="does">Holds the sample company facts as eight structured policy sections.</span></li><li class="is-n8n"><span class="tool">n8n + Supabase</span><strong>Save to Supabase</strong><span class="does">Writes each chunk and its embedding to the Supabase vector store (pgvector).</span></li></ol><figcaption>The four-node linear loader: Run to load knowledge base, Clear old knowledge, Company Knowledge Text, Save to Supabase.</figcaption></figure>
@@ -136,7 +136,7 @@ Menu
 </nav>
 </div></div>
 </footer>
-<script src="/js/main.js?v=40"></script>
+<script src="/js/main.js?v=41"></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "36599263344846338d6b1fcb73837786"}'></script>
 </body>
 </html>

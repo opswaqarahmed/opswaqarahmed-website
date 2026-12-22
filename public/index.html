@@ -89,13 +89,23 @@ Menu
 </div>
 </section>
 <section class="section section--tight" aria-label="What I build with">
-<div class="container"><ul class="stack-strip" aria-label="What I build with"><li><strong>AI Agents &amp; RAG</strong><span>Knowledge bases, semantic retrieval, and agent steps</span></li><li><strong>GoHighLevel</strong><span>Contacts, tags, pipelines, and workflows</span></li><li><strong>n8n Workflows</strong><span>Integrations, lead scoring, and agent automation</span></li><li><strong>Supabase pgvector</strong><span>RAG knowledge base, Gemini Embeddings, RLS</span></li></ul></div>
+<div class="container"><ul class="stack-strip" aria-label="What I build with"><li><strong>GoHighLevel</strong><span>Contacts, tags, pipelines, and workflows</span></li><li><strong>n8n Workflows</strong><span>Integrations, lead scoring, and agent automation</span></li><li><strong>AI Agents &amp; RAG</strong><span>Knowledge bases, semantic retrieval, and agent steps</span></li><li><strong>Supabase pgvector</strong><span>RAG knowledge base, Gemini Embeddings, RLS</span></li></ul></div>
 </section>
 <section class="section section--white" id="tested-builds" aria-labelledby="tested-title">
 <div class="container">
 <div class="section-head"><p class="kicker">Selected work</p><h2 id="tested-title">Tested builds, with the results published.</h2><p>Demo builds for a fictional remodeling company, using test data. Each links to its files and test results on GitHub. I have also delivered paid automation projects for multiple clients, independently and through Bizko. Those client details stay private.</p></div>
 <ul class="shot-cards"><li><img src="/assets/img/work/estimate-to-job.webp" alt="Diagram of the estimate-to-job system. Green steps ran in testing; one step is done by a person" width="1200" height="538" loading="lazy" decoding="async"><div><p class="proof-num"><strong>5 of 5</strong> workflows passed</p><h3><a href="https://github.com/opswaqarahmed/home-service-automation-demos/tree/main/p09-estimate-to-job" rel="noopener noreferrer" target="_blank">Estimate to completed job<span class="visually-hidden"> (opens in a new tab)</span></a></h3><p class="tools">GoHighLevel</p><p>Follows up an unanswered estimate by email, and gives the sales team a task after 5 days. Once a deal is won, it runs onboarding, job updates and written approval of extra work.</p><p><strong>Still open:</strong> the 5-day wait was tested at 5 minutes, and two workflows had wording changes after their test.</p></div></li><li><img src="/assets/img/work/reply-stops.webp" alt="GoHighLevel log showing a contact removed from the follow-up after replying" width="1120" height="378" loading="lazy" decoding="async"><div><p class="proof-num"><strong>Stops</strong> when the customer replies</p><h3><a href="https://github.com/opswaqarahmed/home-service-automation-demos/tree/main/p06-nurture-reply-loop" rel="noopener noreferrer" target="_blank">Lead follow-up that stops on reply<span class="visually-hidden"> (opens in a new tab)</span></a></h3><p class="tools">GoHighLevel</p><p>Sends one offer, waits for a reply, then sends up to three follow-ups and one closing email. A reply or a booking ends it.</p><p><strong>Still open:</strong> the real 24-hour and multi-day waits have not been run.</p></div></li><li><img src="/assets/img/work/supplier-bids-full.webp" alt="n8n workflow that ranks supplier bids and updates GoHighLevel" width="820" height="412" loading="lazy" decoding="async"><div><p class="proof-num"><strong>12 of 12</strong> database tests, on three runs</p><h3><a href="https://github.com/opswaqarahmed/home-service-automation-demos/tree/main/p08-supplier-bid-automation" rel="noopener noreferrer" target="_blank">Supplier bid management<span class="visually-hidden"> (opens in a new tab)</span></a></h3><p class="tools">n8n + PostgreSQL + GoHighLevel</p><p>Emails matching suppliers a private link, accepts one bid per link and writes a ranked list to the CRM record.</p><p><strong>Still open:</strong> the bid form runs on a local machine.</p></div></li></ul>
 <div class="btn-row"><a class="btn" href="/projects/">See all six main projects</a><a class="btn btn--quiet ext" href="https://github.com/opswaqarahmed/home-service-automation-demos" rel="noopener noreferrer" target="_blank">See the full demo system on GitHub<span class="visually-hidden"> (opens in a new tab)</span></a></div>
+</div>
+</section>
+<section class="section section--tight" aria-label="White-label builds for GoHighLevel agencies">
+<div class="container">
+<aside class="agency-callout" aria-labelledby="home-agency-title">
+<p class="kicker">For GoHighLevel agencies</p>
+<h3 id="home-agency-title">White-label builds behind your brand.</h3>
+<p>I build white-label follow-up systems, AI receptionists and n8n workflows inside your clients' sub-accounts. You keep the client relationship. I work from a written scope and hand over documentation your team can support.</p>
+<div class="btn-row"><a class="btn" href="/contact/#audit-form">Talk about white-label work</a></div>
+</aside>
 </div>
 </section>
 <section class="section" aria-labelledby="stall-title">
@@ -109,9 +119,9 @@ Menu
 <div class="calc-card" id="calc" hidden>
 <div class="calc-card-head">
 <div>
-<span class="chip chip--plain" style="margin-bottom:8px">Lead Leakage &amp; Overhead Calculator</span>
+<span class="chip chip--plain" style="margin-bottom:8px">Admin time calculator</span>
 <h3>What is manual admin costing your business?</h3>
-<p>Select a trade profile below or put in your own numbers. Arithmetic calculated on your visits and time, not an empty promise of savings.</p>
+<p>Pick a profile or put in your own numbers. This is simple arithmetic, not a promise of savings.</p>
 </div>
 <div class="calc-presets" role="group" aria-label="Trade profile presets">
 <button type="button" class="calc-preset-btn" data-visits="3" data-mins="30" data-rate="45">Small Contractor <small>(3 visits/wk)</small></button>
@@ -145,7 +155,7 @@ Menu
 <p class="calc-annual-val">~<span id="c-annual-hours">208</span> hours / year</p>
 <p class="calc-note">Calculated as (visits &times; 52 &divide; 12 &times; mins &divide; 60). We verify your real baseline during the 15-minute consultation.</p>
 </div>
-<a class="btn btn--small btn--block" href="/contact/#audit-form">Reclaim this time</a>
+<a class="btn btn--small btn--block" href="/contact/#audit-form">Talk through your numbers</a>
 </div>
 </div>
 </div>
@@ -158,18 +168,8 @@ Menu
 <h2 id="what-title">Start with follow-up. Add the rest when you need it.</h2>
 <p>We start with the handoff that costs you the most, and build the smallest system that fixes it. For most remodelers, that is the enquiry or estimate nobody chased.</p>
 </div>
-<ul class="rows"><li><div><p class="flag">01 · Start here</p><h3>Enquiry and Estimate Follow-up</h3><p class="tools">GoHighLevel + n8n</p></div><p>Every enquiry gets a first reply, and every estimate is followed up until the customer answers. You approve every message before it goes out.</p><ul class="ticks"><li>One place for every lead, with a stage, a source and a next step</li><li>Follow-up stops when the customer replies, books, accepts or says no</li><li>Your team is alerted when a person is needed</li><li>A test record of what was checked in your account and what passed</li></ul></li><li><div><p class="flag">02</p><h3>AI Knowledge Base Foundation</h3><p class="tools">n8n + Gemini Embeddings + Supabase pgvector</p></div><p>A one-click RAG library built across structured sections of your business policies, so AI assistants answer strictly from verified company facts instead of inventing prices or permit promises.</p><ul class="ticks"><li>One-click n8n run clears and reloads the library with zero duplicates</li><li>Structured policy sections: services, service areas, pricing rules, permits, and site visit process</li><li>Stored in your own Supabase project with pgvector vector(3072) and Row Level Security</li></ul></li><li><div><p class="flag">03</p><h3>24/7 AI Website Receptionist + GoHighLevel Pipeline</h3><p class="tools">RAG Chat Widget + GoHighLevel + n8n</p></div><p>A 24/7 RAG chat widget that answers after-hours homeowner inquiries strictly from verified company facts, and collects the project type, timeline and city. The handoff to GoHighLevel is built and tested in your account before launch.</p><ul class="ticks"><li>Answers grounded strictly in your verified knowledge base, day and night</li><li>Lead qualified in chat (project type, timeline, city) before team notification</li><li>GoHighLevel handoff for contacts, tags and stages, tested in your account before launch</li><li>Hands over gracefully to a human for final quotes and custom scope questions</li></ul></li><li><div><p class="flag">04</p><h3>Lead Operations, Supplier Quote Automation & Monthly Retainer</h3><p class="tools">GoHighLevel + n8n</p></div><p>Multi-channel lead routing, automated supplier quote matching, weekly executive reporting, and ongoing knowledge-base refreshes.</p><ul class="ticks"><li>Leads from forms, chat, and calls routed into one unified GoHighLevel pipeline</li><li>Suppliers matched by trade and city with automated quote requests and dated CRM tasks</li><li>Weekly executive reporting generated directly from verified CRM opportunity data</li><li>Knowledge base and workflows refreshed as your trade services and pricing policies evolve</li></ul></li></ul>
+<ul class="rows"><li><div><p class="flag">01 · Start here</p><h3>Enquiry and Estimate Follow-up</h3><p class="tools">GoHighLevel + n8n</p></div><p>Every enquiry gets a first reply, and every estimate is followed up until the customer answers. You approve every message before it goes out.</p><ul class="ticks"><li>One place for every lead, with a stage, a source and a next step</li><li>Follow-up stops when the customer replies, books, accepts or says no</li><li>Your team is alerted when a person is needed</li><li>A test record of what was checked in your account and what passed</li></ul></li><li><div><p class="flag">02</p><h3>AI Knowledge Base Foundation</h3><p class="tools">n8n + Gemini Embeddings + Supabase pgvector</p></div><p>A one-click RAG library built across structured sections of your business policies, so AI assistants answer strictly from verified company facts instead of inventing prices or permit promises.</p><ul class="ticks"><li>One-click n8n run clears and reloads the library with zero duplicates</li><li>Structured policy sections: services, service areas, pricing rules, permits, and site visit process</li><li>Stored in your own Supabase project with pgvector vector(3072) and Row Level Security</li></ul></li><li><div><p class="flag">03</p><h3>24/7 AI Website Receptionist + GoHighLevel Pipeline</h3><p class="tools">RAG Chat Widget + GoHighLevel + n8n</p></div><p>A 24/7 RAG chat widget that answers after-hours homeowner enquiries strictly from verified company facts, and collects the project type, timeline and city. The handoff to GoHighLevel is built and tested in your account before launch.</p><ul class="ticks"><li>Answers grounded strictly in your verified knowledge base, day and night</li><li>Lead qualified in chat (project type, timeline, city) before team notification</li><li>GoHighLevel handoff for contacts, tags and stages, tested in your account before launch</li><li>Hands over gracefully to a human for final quotes and custom scope questions</li></ul></li><li><div><p class="flag">04</p><h3>Lead Operations, Supplier Quote Automation & Monthly Retainer</h3><p class="tools">GoHighLevel + n8n</p></div><p>Multi-channel lead routing, automated supplier quote matching, weekly executive reporting, and ongoing knowledge-base refreshes.</p><ul class="ticks"><li>Leads from forms, chat, and calls routed into one unified GoHighLevel pipeline</li><li>Suppliers matched by trade and city with automated quote requests and dated CRM tasks</li><li>Weekly executive reporting generated directly from verified CRM opportunity data</li><li>Knowledge base and workflows refreshed as your trade services and pricing policies evolve</li></ul></li></ul>
 <div class="btn-row"><a class="btn btn--quiet" href="/services/">Packages and FAQ</a></div>
-</div>
-</section>
-<section class="section section--tight" aria-label="White-label builds for GoHighLevel agencies">
-<div class="container">
-<aside class="agency-callout" aria-labelledby="home-agency-title">
-<p class="kicker">For GoHighLevel agencies</p>
-<h3 id="home-agency-title">White-label builds behind your brand.</h3>
-<p>As an AI Automation Expert for GoHighLevel marketing agencies, I build white-label follow-up systems, AI receptionists and n8n workflows inside your clients' sub-accounts. You keep the client relationship. I work from a written scope and hand over documentation your team can support.</p>
-<div class="btn-row"><a class="btn" href="/contact/#audit-form">Talk about white-label work</a></div>
-</aside>
 </div>
 </section>
 <section class="section section--navy on-navy section--glow" aria-labelledby="flag-title">
@@ -219,8 +219,8 @@ Menu
 <section class="section section--navy on-navy" aria-labelledby="why-title">
 <div class="container split">
 <div>
-<p class="kicker">Why trust the agents</p>
-<h2 id="why-title">AI automation, run the way a bank branch runs its day.</h2>
+<p class="kicker">Why trust the work</p>
+<h2 id="why-title">Automation, run the way a bank branch runs its day.</h2>
 <p style="margin-top:18px">Before automation, I spent nearly eight years in branch banking operations at MCB Bank, where every entry has to be accounted for before the day closes. I build AI agents and lead systems with the same controls.</p>
 <div class="btn-row"><a class="btn btn--quiet" href="/about/">More about me</a></div>
 </div>
@@ -295,7 +295,7 @@ Menu
 </nav>
 </div></div>
 </footer>
-<script src="/js/main.js?v=40"></script>
+<script src="/js/main.js?v=41"></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "36599263344846338d6b1fcb73837786"}'></script>
 </body>
 </html>
