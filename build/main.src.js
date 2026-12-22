@@ -1,47 +1,30 @@
-// Mobile navigation toggle. The site works without this file:
-// with JavaScript off, the full navigation stays visible.
 (function () {
   "use strict";
   document.documentElement.classList.add("js");
-
   var toggle = document.querySelector(".nav-toggle");
   var nav = document.getElementById("site-nav");
   if (!toggle || !nav) return;
-
   function setOpen(open) {
     toggle.setAttribute("aria-expanded", open ? "true" : "false");
     nav.classList.toggle("is-open", open);
   }
-
   toggle.addEventListener("click", function () {
     setOpen(toggle.getAttribute("aria-expanded") !== "true");
   });
-
-  // Close after choosing a link (same-page anchors on mobile).
   nav.addEventListener("click", function (e) {
     if (e.target.closest("a")) setOpen(false);
   });
-
-  // Escape closes the menu and returns focus to the button.
   document.addEventListener("keydown", function (e) {
     if (e.key === "Escape" && toggle.getAttribute("aria-expanded") === "true") {
       setOpen(false);
       toggle.focus();
     }
   });
-
-  // Reset when the window grows past the mobile breakpoint.
   var mq = window.matchMedia("(min-width: 1080px)");
   var onChange = function () { if (mq.matches) setOpen(false); };
   if (mq.addEventListener) mq.addEventListener("change", onChange);
   else if (mq.addListener) mq.addListener(onChange);
 })();
-
-// Consultation form: validates, then sends the answers.
-// If the form posts to the n8n intake webhook (GoHighLevel + n8n) or to Formspree, it is sent in the
-// background (fetch) and the visitor stays on the page.
-// Otherwise (or if sending fails) it opens the visitor's email app with the answers filled in.
-// Without JavaScript the form still submits normally to its action.
 (function () {
   "use strict";
   var form = document.getElementById("audit-form");
@@ -50,14 +33,12 @@
     var status = document.getElementById("form-status");
     var button = form.querySelector('button[type="submit"]');
     var buttonHtml = button ? button.innerHTML : "";
-    var to = form.getAttribute("data-email") || "meetwith.waqarahmed@gmail.com";
+    var to = form.getAttribute("data-email") || "ops.waqarahmed@gmail.com";
     var action = form.getAttribute("action") || "";
     var useWebhook = form.getAttribute("data-intake") === "webhook" && /^https:\/\//.test(action);
     var useFormspree = useWebhook || /^https:\/\/formspree\.io\/f\/[A-Za-z0-9]+$/.test(action);
     var busy = false;
-
     var v = function (id) { return document.getElementById(id).value.trim(); };
-
     function mailtoHref() {
       var lines = [
         "Consultation request",
@@ -77,7 +58,6 @@
       return "mailto:" + to + "?subject=" + encodeURIComponent("Consultation request: " + v("f-help")) +
         "&body=" + encodeURIComponent(lines.join("\n"));
     }
-
     function showError(msg, withEmailLink) {
       errorBox.textContent = msg;
       if (withEmailLink) {
@@ -87,7 +67,6 @@
         a.textContent = "Send it from your email app instead";
         errorBox.appendChild(a);
         errorBox.appendChild(document.createTextNode(", or email " + to + "."));
-        // One-click copy of the address, so a visitor can still reach me if sending fails
         var copy = document.createElement("button");
         copy.type = "button";
         copy.className = "btn btn--quiet btn--small copy-btn";
@@ -107,7 +86,6 @@
       }
       errorBox.hidden = false;
     }
-
     function setBusy(on) {
       busy = on;
       if (!button) return;
@@ -116,7 +94,6 @@
       if (on) button.textContent = "Sending...";
       else button.innerHTML = buttonHtml;
     }
-
     form.addEventListener("submit", function (e) {
       e.preventDefault();
       if (busy) return;
@@ -133,20 +110,17 @@
       }
       errorBox.hidden = true;
       status.textContent = "";
-
       if (!useFormspree || !window.fetch || !window.FormData) {
         window.location.href = mailtoHref();
         status.textContent = "Your email app should open with your request filled in. If it doesn't, email " + to + " directly.";
         return;
       }
-
       var data = new FormData(form);
       data.set("Marketing consent", document.getElementById("f-marketing").checked ? "Yes" : "No");
       data.set("_subject", "Consultation request: " + v("f-help") + " / " + v("f-trade"));
       if (useWebhook) { data.set("page", window.location.href); data.set("submitted_at", new Date().toISOString()); }
       setBusy(true);
       status.textContent = "Sending your request...";
-
       fetch(form.action, { method: "POST", body: data, headers: { "Accept": "application/json" } })
         .then(function (res) {
           if (res.ok) {
@@ -175,8 +149,6 @@
         .then(function () { setBusy(false); });
     });
   }
-
-  // Copy-email buttons
   Array.prototype.forEach.call(document.querySelectorAll(".copy-btn"), function (btn) {
     btn.addEventListener("click", function () {
       var text = btn.getAttribute("data-copy");
@@ -192,13 +164,10 @@
     });
   });
 })();
-
-// Lead Cost Calculator: interactive presets and animated number rolling.
 (function () {
   "use strict";
   var box = document.getElementById("calc");
   if (!box) return;
-
   var visits = document.getElementById("c-visits"),
       mins = document.getElementById("c-min"),
       rate = document.getElementById("c-rate");
@@ -206,11 +175,8 @@
       costOut = document.getElementById("c-cost"),
       annualOut = document.getElementById("c-annual-hours");
   var presetBtns = box.querySelectorAll(".calc-preset-btn");
-
   var currentHours = 17, currentCost = 953, currentAnnual = 208;
-
   function num(el) { var n = parseFloat(el.value); return isFinite(n) && n > 0 ? n : 0; }
-
   function animateRoll(el, start, end, duration, isCurrency, suffix) {
     if (!el) return;
     if (Math.abs(end - start) < 0.2) {
@@ -240,13 +206,11 @@
     }
     window.requestAnimationFrame(step);
   }
-
   function update(animate) {
     var v = num(visits), m = num(mins), r = num(rate);
     var targetHours = v * 52 / 12 * m / 60;
     var targetCost = targetHours * r;
     var targetAnnual = v * 52 * m / 60;
-
     if (animate && window.requestAnimationFrame) {
       animateRoll(hoursOut, currentHours, targetHours, 400, false);
       if (costOut) {
@@ -267,7 +231,6 @@
     currentCost = targetCost;
     currentAnnual = targetAnnual;
   }
-
   Array.prototype.forEach.call(presetBtns, function (btn) {
     btn.addEventListener("click", function () {
       Array.prototype.forEach.call(presetBtns, function (b) { b.classList.remove("is-active"); });
@@ -278,7 +241,6 @@
       update(true);
     });
   });
-
   [visits, mins, rate].forEach(function (el) {
     el.addEventListener("input", function () {
       Array.prototype.forEach.call(presetBtns, function (b) {
@@ -290,7 +252,6 @@
       update(true);
     });
   });
-
   var form = box.querySelector("form");
   if (form) form.addEventListener("submit", function (e) { e.preventDefault(); });
   box.hidden = false;

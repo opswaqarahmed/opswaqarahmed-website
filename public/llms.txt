@@ -1,4 +1,4 @@
-# Waqar Ahmed | AI Automation
+# Waqar Ahmed | GoHighLevel & n8n Automation Specialist
 
 > GoHighLevel & n8n Automation Specialist. Helps home remodelers follow up on every enquiry and estimate until the customer replies. Also builds 24/7 AI website receptionists (RAG), GoHighLevel (GHL) pipelines, n8n workflows, and Supabase (pgvector) knowledge bases for home remodelers, residential contractors and home-service businesses worldwide, with modular backend architecture for GoHighLevel client sub-accounts. Based in Khairpur District, Sindh, Pakistan. Available remotely worldwide. Make every lead move forward.
 
@@ -9,7 +9,7 @@ Waqar Ahmed's client-facing services are strictly AI agents, GoHighLevel, n8n wo
 - Agency partners: CRM and marketing agencies seeking clean, modular GoHighLevel Sub-Account + n8n + Supabase pgvector backend builds and technical partnerships.
 
 ## About
-- Role: GoHighLevel & n8n Automation Specialist · Bizko & @opswaqarahmed.
+- Role: GoHighLevel & n8n Automation Specialist · BIZKO & @opswaqarahmed.
 - Background: Nearly eight years in branch banking operations at MCB Bank Limited before specializing in AI automation. MBA (2014), BBA (Honors) (2013).
 - Specializing in AI automation since June 2024.
 - Training: The AI Automation Engine – Professional GoHighLevel Certification, LOOP Institute of Applied AI (November 2026).
@@ -22,21 +22,21 @@ Waqar Ahmed's client-facing services are strictly AI agents, GoHighLevel, n8n wo
 - [01: Enquiry and Estimate Follow-up](https://opswaqarahmed.pages.dev/services/) (GoHighLevel + n8n): Every enquiry gets a first reply, and every estimate is followed up until the customer answers. Follow-up stops on a reply, a booking, a yes or a no.
 - [02: AI Knowledge Base Foundation](https://opswaqarahmed.pages.dev/services/) (n8n + Gemini Embeddings + Supabase pgvector): A one-click RAG library built from structured sections of business policies, so AI assistants answer strictly from verified company facts instead of inventing prices or permit promises.
 - [03: 24/7 AI Website Receptionist + GoHighLevel Pipeline](https://opswaqarahmed.pages.dev/services/) (RAG Chat Widget + GoHighLevel + n8n): A 24/7 RAG chat widget that answers after-hours homeowner inquiries strictly from verified company facts, and collects the project type, timeline and city. The GoHighLevel handoff is built and tested in the client's account before launch.
-- [04: Lead Operations, Supplier Quote Automation & Monthly Retainer](https://opswaqarahmed.pages.dev/services/) (GoHighLevel + n8n): Multi-channel lead routing, automated supplier quote matching, weekly executive reporting, and ongoing knowledge-base refreshes.
+- [04: Supplier Quote Requests and Monthly Support](https://opswaqarahmed.pages.dev/services/) (GoHighLevel + n8n): Quote requests to matching suppliers with CRM notes and tasks, plus a monthly check, error fixes and small changes.
 
 ## Agency Callout
 - Available for direct business builds and technical backend partnerships with CRM & marketing agencies (modular GoHighLevel Sub-Account + n8n + Supabase pgvector architecture).
 
-## Tested Builds (published results)
-- [Estimate to completed job](https://github.com/opswaqarahmed/home-service-automation-demos/tree/main/p09-estimate-to-job): GoHighLevel. 5 of 5 workflows passed; the 5-day wait was tested at 5 minutes.
-- [Lead follow-up that stops on reply](https://github.com/opswaqarahmed/home-service-automation-demos/tree/main/p06-nurture-reply-loop): GoHighLevel. Reply, booking and opt-out exits passed with shortened waits.
-- [Visit reminders and no-show recovery](https://github.com/opswaqarahmed/home-service-automation-demos/tree/main/p07-visit-reminders-no-show): GoHighLevel. All three visit outcomes passed.
-- [Supplier bid management](https://github.com/opswaqarahmed/home-service-automation-demos/tree/main/p08-supplier-bid-automation): n8n + PostgreSQL + GoHighLevel. 12 of 12 database tests passed, in three runs.
-- [AI website receptionist in three languages](https://github.com/opswaqarahmed/home-service-automation-demos/tree/main/p12-rag-receptionist): 12 of 12 search tests and 19 of 19 chat checks passed.
-- [Quote intake and 48-hour follow-up](https://github.com/opswaqarahmed/home-service-automation-demos/tree/main/p03-quote-intake-follow-up): all 23 tests run so far passed; 12 planned tests not run.
+## Case Studies (demo builds for a fictional remodeling company, test data)
+- [Supplier quote requests and bid comparison](https://opswaqarahmed.pages.dev/projects/#supplier-bids): 12 of 12 database tests passed, on three runs. Still open: The bid form is not hosted publicly.
+- [AI website receptionist in three languages](https://opswaqarahmed.pages.dev/projects/#ai-receptionist): 19 of 19 chat checks passed. Still open: Not publicly hosted or linked to the CRM.
+- [Supplier quote request automation, published by LOOP](https://opswaqarahmed.pages.dev/projects/#loop-supplier-requests): 4 of 4 supplier emails accepted by Gmail. Still open: Delivery to supplier inboxes not confirmed.
+- [Quote intake and 48-hour follow-up](https://opswaqarahmed.pages.dev/projects/#quote-intake): 23 of 23 tests run so far passed; 12 not run. Still open: 12 of 35 planned tests not run.
+- [Estimate to completed job](https://opswaqarahmed.pages.dev/projects/#estimate-to-job): 5 of 5 workflows passed. Still open: The 5-day wait was tested at 5 minutes.
+- [Visit reminders and no-show recovery](https://opswaqarahmed.pages.dev/projects/#visit-reminders): 3 of 3 visit outcomes passed. Still open: The 2-hour reminder used a shortened wait.
 
 ## Demo Builds (Sample Company)
-These are demo builds for a sample company (Demo), using test or demo data. I have also delivered paid automation projects for multiple clients, independently and through Bizko. Those client details stay private.
+These are demo builds for a sample company (Demo), using test or demo data. I have also delivered paid automation projects for multiple clients, independently and through BIZKO. Those client details stay private.
 - [Website Estimate Assistant / 24/7 AI Website Receptionist](https://opswaqarahmed.pages.dev/projects/website-estimate-assistant/): A RAG agent and chat widget for a sample company website that answers visitor questions from the business's own verified facts, day or night. Offered to clients as the 24/7 AI Website Receptionist.
 - [AI Knowledge Base and RAG Loader](https://opswaqarahmed.pages.dev/projects/ai-knowledge-base-rag-loader/): 4-node linear n8n loader (Run to load knowledge base -> Clear old knowledge -> Company Knowledge Text -> Save to Supabase) with 3 helper nodes (Gemini Embeddings at vector(3072), Default Data Loader, Recursive Character Text Splitter at chunk size 900 / overlap 120), 8 structured policy sections, Row Level Security, and a 1-click deduplicated refresh.
 - [Supplier quote automation](https://opswaqarahmed.pages.dev/projects/supplier-quote-requests/): n8n + GoHighLevel supplier matching; one sample run found 4 matching suppliers with 0 send failures; about 17 hours a month saved is an estimate (8 site visits a week), not a measured result.
@@ -49,7 +49,7 @@ These are demo builds for a sample company (Demo), using test or demo data. I ha
 - [Home](https://opswaqarahmed.pages.dev/)
 - [Services and FAQ](https://opswaqarahmed.pages.dev/services/)
 - [Career](https://opswaqarahmed.pages.dev/career/)
-- [Work](https://opswaqarahmed.pages.dev/projects/)
+- [Case studies](https://opswaqarahmed.pages.dev/projects/)
 - [About](https://opswaqarahmed.pages.dev/about/)
 - [Contact](https://opswaqarahmed.pages.dev/contact/)
 - [Privacy Policy](https://opswaqarahmed.pages.dev/privacy/)

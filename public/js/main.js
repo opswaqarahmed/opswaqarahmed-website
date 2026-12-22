@@ -33,7 +33,7 @@
     var status = document.getElementById("form-status");
     var button = form.querySelector('button[type="submit"]');
     var buttonHtml = button ? button.innerHTML : "";
-    var to = form.getAttribute("data-email") || "meetwith.waqarahmed@gmail.com";
+    var to = form.getAttribute("data-email") || "ops.waqarahmed@gmail.com";
     var action = form.getAttribute("action") || "";
     var useWebhook = form.getAttribute("data-intake") === "webhook" && /^https:\/\//.test(action);
     var useFormspree = useWebhook || /^https:\/\/formspree\.io\/f\/[A-Za-z0-9]+$/.test(action);
