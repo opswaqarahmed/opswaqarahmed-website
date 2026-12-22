@@ -1,6 +1,6 @@
 """Build the whole static site into ../public.
 
-WARNING (20 Dec 2026): public/ has newer hand edits (career page, tested builds, page titles, menu) that are
+WARNING (22 Dec 2026): public/ has newer hand edits (career page, tested builds, page titles, menu, fonts, sitemap, hero) that are
 not in this file. Running this script will overwrite them. Port them here first.
 
 Brand v3.5 ("Agent Ledger": AI Automation). Everything a visitor reads is defined in this file:
