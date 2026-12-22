@@ -335,7 +335,8 @@ input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px soli
 .footer-brand .meta a{color:var(--mint)}
 .site-footer{background:var(--night);color:var(--on-navy-muted);padding:64px 0 28px;font-size:.98rem}
 .footer-grid{display:grid;gap:40px}
-@media (min-width:860px){.footer-grid{grid-template-columns:5fr 2fr 3fr;gap:64px}}
+@media (min-width:560px) and (max-width:859px){.footer-grid{grid-template-columns:1fr 1fr}.footer-brand{grid-column:1/-1}}
+@media (min-width:860px){.footer-grid{grid-template-columns:5fr 2fr 2fr 3fr;gap:48px}}
 .footer-tagline{margin:20px 0 10px;font:750 1.5rem/1.2 var(--serif);letter-spacing:-.02em;color:#fff}
 .footer-brand p{max-width:34ch}
 .footer-brand .meta{margin-top:16px;display:grid;gap:4px}
@@ -454,3 +455,6 @@ input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px soli
 .showcase dd{margin:0;color:var(--slate)}
 @media (min-width:900px){.showcase>li{grid-template-columns:7fr 5fr;gap:48px;align-items:start}.showcase>li:nth-child(even) figure{order:2}.showcase>li:nth-child(even){grid-template-columns:5fr 7fr}}
 .shot-cards img{object-position:left top}
+.footer-brand p{max-width:40ch}
+.footer-contact li{display:flex;align-items:center;min-height:36px}
+.footer-contact a{color:var(--mint)}
