@@ -19,7 +19,7 @@ Source for my portfolio website. I build lead-to-job systems for home-service bu
 | AI Receptionist (`/projects/website-estimate-assistant/`) | Flagship case study: RAG agent + chat widget (demo build for a sample company) |
 | Case studies (`/projects/`) | Six case studies (problem, build, tools, results, open items, proof), six more parts of the demo system, and earlier builds |
 | Career (`/career/`) | Experience, skills, selected projects and certification, for recruiters |
-| About (`/about/`) | Branch banking operations background (~8 years at MCB Bank Limited), principles, working hours |
+| About (`/about/`) | Branch banking operations background (nearly 8 years at MCB Bank Limited), principles, working hours |
 | Contact (`/contact/`) | 15-minute consultation form (GoHighLevel + n8n intake webhook when set, Formspree until then), AI receptionist widget hook, LinkedIn, email |
 
 ### How results are labelled
