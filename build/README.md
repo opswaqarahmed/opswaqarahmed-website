@@ -1,5 +1,7 @@
 # How to update opswaqarahmed.pages.dev
 
+> **Do not run `build.py` for now (22 December 2026).** The pages in `public` were edited directly and are newer than `build.py`. Running it would undo those edits.
+
 The live site is the `public` folder. Cloudflare Pages publishes it automatically every time
 the `main` branch of github.com/opswaqarahmed/opswaqarahmed-website changes.
 

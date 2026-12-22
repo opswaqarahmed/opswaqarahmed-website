@@ -1,4 +1,4 @@
-Contact: mailto:meetwith.waqarahmed@gmail.com
+Contact: mailto:ops.waqarahmed@gmail.com
 Contact: https://opswaqarahmed.pages.dev/contact/
 Expires: 2027-11-07T23:59:59.000Z
 Preferred-Languages: en

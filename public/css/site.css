@@ -436,3 +436,21 @@ input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px soli
 .shot-cards .tools{margin:6px 0 14px;font-size:.9rem}
 .shot-cards p strong{color:var(--ink)}
 .shot-cards p:last-child{margin-bottom:0}
+
+/* ---------- v41: project showcase ---------- */
+.proof-num{margin:0 0 10px!important;font:500 .95rem/1.3 var(--sans);color:var(--slate)}
+.proof-num strong{display:block;font:750 1.9rem/1.1 var(--serif);letter-spacing:-.02em;color:var(--teal)!important}
+.showcase{list-style:none;margin:0;padding:0}
+.showcase>li{display:grid;gap:24px;padding:48px 0;border-top:1px solid var(--rule-strong)}
+.showcase>li:first-child{padding-top:0;border-top:0}
+.showcase figure{margin:0}
+.showcase img{width:100%;border:1px solid var(--rule-strong);border-radius:12px;background:#fff}
+.showcase h3{font:700 1.6rem/1.2 var(--serif);letter-spacing:-.02em}
+.showcase h3 a{color:var(--ink)}
+.showcase h3 a:hover{color:var(--teal)}
+.showcase .tools{margin:6px 0 16px;font-size:.92rem;color:var(--slate)}
+.showcase dl{margin:0;display:grid;gap:12px}
+.showcase dt{font:700 .92rem/1.4 var(--sans);color:var(--ink)}
+.showcase dd{margin:0;color:var(--slate)}
+@media (min-width:900px){.showcase>li{grid-template-columns:7fr 5fr;gap:48px;align-items:start}.showcase>li:nth-child(even) figure{order:2}.showcase>li:nth-child(even){grid-template-columns:5fr 7fr}}
+.shot-cards img{object-position:left top}
