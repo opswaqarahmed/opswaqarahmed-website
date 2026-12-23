@@ -20,9 +20,10 @@ Waqar Ahmed's client-facing services are strictly AI agents, GoHighLevel, n8n wo
 
 ## Productized Packages
 - [01: Enquiry and Estimate Follow-up](https://opswaqarahmed.pages.dev/services/) (GoHighLevel + n8n): Every enquiry gets a first reply, and every estimate is followed up until the customer answers. Follow-up stops on a reply, a booking, a yes or a no.
-- [02: AI Knowledge Base Foundation](https://opswaqarahmed.pages.dev/services/) (n8n + Gemini Embeddings + Supabase pgvector): A one-click RAG library built from structured sections of business policies, so AI assistants answer strictly from verified company facts instead of inventing prices or permit promises.
-- [03: 24/7 AI Website Receptionist + GoHighLevel Pipeline](https://opswaqarahmed.pages.dev/services/) (RAG Chat Widget + GoHighLevel + n8n): A 24/7 RAG chat widget that answers after-hours homeowner inquiries strictly from verified company facts, and collects the project type, timeline and city. The GoHighLevel handoff is built and tested in the client's account before launch.
-- [04: Supplier Quote Requests and Monthly Support](https://opswaqarahmed.pages.dev/services/) (GoHighLevel + n8n): Quote requests to matching suppliers with CRM notes and tasks, plus a monthly check, error fixes and small changes.
+- [02: Estimate Follow-up only](https://opswaqarahmed.pages.dev/services/): Estimate follow-up, stop rules, alerts and a test record.
+- [03: Monthly Support](https://opswaqarahmed.pages.dev/services/): A monthly check, error fixes, small wording changes and one short report.
+- [04: AI Website Receptionist (add-on)](https://opswaqarahmed.pages.dev/services/): Website chat that answers only from approved information and passes leads to GoHighLevel.
+- Terms: half before work starts, half when it goes live; 14 days of fixes after launch included. Not included: ads, website design, phone answering and text messages.
 
 ## Agency Callout
 - Available for direct business builds and technical backend partnerships with CRM & marketing agencies (modular GoHighLevel Sub-Account + n8n + Supabase pgvector architecture).
